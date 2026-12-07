@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Unofficial web ports of Team Forever's Sonic fan games, playable in a browser or from your phone's home screen.">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icons/favicon.png">
+<link rel="stylesheet" href="site.css">
+<title>Sonic Ports</title>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">Sonic Ports</a>
+    <nav aria-label="Site">
+      <a href="#games">Games</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="badges">
+      <span class="badge warn"><span class="dot"></span>Beta, iPhone and web</span>
+    </div>
+    <h1>Classic Sonic,<br>on your home screen.</h1>
+    <p class="lead">Web ports of Team Forever's Sonic fan games. Each one installs from Safari as an app, opens fullscreen and works offline. You bring the game files from your own copy.</p>
+  </div>
+
+  <section id="games" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Games</p>
+        <h2>Pick a game</h2>
+        <p>Each game has its own instructions page, with what works, what you need, and how to install it.</p>
+      </div>
+      <div class="games">
+        <a class="card game" href="https://noahnininger.github.io/s1f-web/install.html">
+          <div class="top">
+            <img src="icons/sonic-1-forever.png" alt="" width="76" height="76">
+            <div>
+              <h3>Sonic 1 Forever</h3>
+              <div class="badges" style="margin:8px 0 0"><span class="badge">Version 1.5.2</span></div>
+            </div>
+          </div>
+          <p class="muted" style="margin:0">Sonic the Hedgehog (2013), expanded with new modes and ways to play.</p>
+          <span class="more">Instructions →</span>
+        </a>
+        <a class="card game" href="https://noahnininger.github.io/s2a-web/install.html">
+          <div class="top">
+            <img src="icons/sonic-2-absolute.png" alt="" width="76" height="76">
+            <div>
+              <h3>Sonic 2 Absolute</h3>
+              <div class="badges" style="margin:8px 0 0"><span class="badge">Version 1.2.2</span></div>
+            </div>
+          </div>
+          <p class="muted" style="margin:0">Sonic the Hedgehog 2 (2013), reimagined with additions drawn from the game's development history.</p>
+          <span class="more">Instructions →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>How these work</h2>
+      </div>
+      <div class="grid">
+        <div class="card note">
+          <h3>Your own game files</h3>
+          <p>No game data is included or hosted here. Each game asks once for files from your own copy and keeps them on your device.</p>
+        </div>
+        <div class="card note">
+          <h3>Runs in the browser</h3>
+          <p>The games are Team Forever's Retro Engine, compiled to WebAssembly. The engine is about 1 MB, and is saved for offline use after the first launch.</p>
+        </div>
+        <div class="card note">
+          <h3>Still a beta</h3>
+          <p>Both games run from the title screen into the levels, but most of each game hasn't been played through yet. Each instructions page lists what doesn't work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Sonic 1 Forever and Sonic 2 Absolute are by <a href="https://github.com/TeamForeverDev">Team Forever</a>. Retro Engine by Christian “Taxman” Whitehead. RSDKv4 decompilation by Rubberduckycooly and RMGRich. Sonic the Hedgehog © SEGA.</p>
+    <p>Unofficial fan ports, not affiliated with SEGA or Team Forever. Source code: <a href="https://github.com/NoahNininger/s1f-web">s1f-web</a>, <a href="https://github.com/NoahNininger/s2a-web">s2a-web</a>, <a href="https://github.com/NoahNininger/sonic-ports">sonic-ports</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
