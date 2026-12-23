@@ -1,0 +1,24 @@
+name = "foreverwebapps-bugs"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+# Pull new GitHub issues into the pending queue every 15 minutes
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+# Sites allowed to submit bugs, vote and use the admin page
+ALLOWED_ORIGINS = "https://foreverwebapps.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "foreverwebapps-bugs"
+# Filled in by `npx wrangler d1 create foreverwebapps-bugs` (see README.md)
+database_id = "00000000-0000-0000-0000-000000000000"
+
+# Secrets (set with `npx wrangler secret put NAME`, never committed):
+#   ADMIN_KEY        - the passphrase for bugs/admin.html (at least 16 characters)
+#   TURNSTILE_SECRET - optional, enables Cloudflare Turnstile's spam check on the bug form
+#   HASH_SALT        - optional, any random text; salts the hashed rate-limit and voter keys
+#   GITHUB_TOKEN     - optional; public repos are read without one

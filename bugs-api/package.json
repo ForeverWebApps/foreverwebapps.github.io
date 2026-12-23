@@ -1,0 +1,12 @@
+{
+  "name": "foreverwebapps-bugs",
+  "private": true,
+  "description": "Known issues API for foreverwebapps.github.io/bugs (Cloudflare Worker + D1)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

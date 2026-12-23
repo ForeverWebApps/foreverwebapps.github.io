@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /bugs/admin.html
+Disallow: /bugs-api/
 
 Sitemap: https://foreverwebapps.github.io/sitemap.xml

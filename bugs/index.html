@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Known issues and bug reports for the Sonic 1 Forever and Sonic 2 Absolute web and iPhone ports, with fix status and a way to report new bugs.">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../icons/favicon.png">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="bugs.css">
+<title>Known Issues</title>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Sonic Ports</a>
+    <nav aria-label="Site">
+      <a href="../#games">Games</a>
+      <a href="./" aria-current="page">Known issues</a>
+      <a class="minor" href="../#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="eyebrow">Known issues</p>
+    <h1>Bugs and fixes</h1>
+    <p class="lead">Problems found in the Sonic 1 Forever and Sonic 2 Absolute ports, and where each fix stands. If a fix is being tested, tell us whether it worked for you.</p>
+    <div class="actions">
+      <a class="btn primary" href="#report">Report a bug</a>
+    </div>
+  </div>
+
+  <section id="issues" style="padding-top:0">
+    <div class="wrap">
+      <div class="filters">
+        <div class="chips" id="gameFilter" role="group" aria-label="Game"></div>
+        <div class="chips" id="statusFilter" role="group" aria-label="Status"></div>
+      </div>
+      <div id="board"><p class="loading">Loading issues…</p></div>
+    </div>
+  </section>
+
+  <section id="report">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Report a bug</p>
+        <h2>Found something broken?</h2>
+        <p>No account needed. Reports are read before they're added to this page, so it may take a little while to appear.</p>
+      </div>
+      <div class="card">
+        <form class="form" id="reportForm" novalidate>
+          <div class="row2">
+            <div class="field">
+              <label for="game">Game</label>
+              <select id="game" name="game" required>
+                <option value="s1f">Sonic 1 Forever</option>
+                <option value="s2a">Sonic 2 Absolute</option>
+                <option value="both">Both / not sure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="device">Device and iOS version <span class="hint">(or browser)</span></label>
+              <input id="device" name="device" maxlength="200" placeholder="e.g. iPhone 15, iOS 18.2, home screen app">
+            </div>
+          </div>
+          <div class="field">
+            <label for="description">What went wrong?</label>
+            <textarea id="description" name="description" maxlength="4000" required placeholder="The first line is used as the title."></textarea>
+          </div>
+          <div class="field">
+            <label for="steps">Steps to make it happen <span class="hint">(optional)</span></label>
+            <textarea id="steps" name="steps" maxlength="4000" placeholder="1. Open Sonic 2 Absolute&#10;2. Choose Special Stage…"></textarea>
+          </div>
+          <div class="field">
+            <label for="name">Name or handle <span class="hint">(optional, shown as the reporter; Anonymous if blank)</span></label>
+            <input id="name" name="name" maxlength="40" autocomplete="nickname" placeholder="e.g. u/yourname">
+          </div>
+          <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div id="turnstile"></div>
+          <button class="btn primary" type="submit">Send report</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Bug reports from <a href="https://github.com/ForeverWebApps/s1f-web/issues">GitHub</a>, Reddit and this page are added here once reviewed. Reporters are credited by the name they gave.</p>
+    <p>Unofficial fan ports, not affiliated with SEGA or Team Forever. Sonic the Hedgehog © SEGA.</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="bugs.js"></script>
+</body>
+</html>

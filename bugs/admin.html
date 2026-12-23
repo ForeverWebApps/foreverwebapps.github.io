@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../icons/favicon.png">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="bugs.css">
+<title>Issue Review</title>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Sonic Ports</a>
+    <nav aria-label="Site">
+      <a href="./">Known issues</a>
+      <a href="admin.html" aria-current="page">Review</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero" style="padding-bottom:20px">
+    <p class="eyebrow">Admin</p>
+    <h2>Review issues</h2>
+    <p class="muted">Pending reports (from GitHub Issues and the report form) stay hidden until you approve them.</p>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <form class="card form" id="login" hidden>
+        <div class="field">
+          <label for="key">Admin key</label>
+          <input id="key" type="password" autocomplete="current-password" required>
+        </div>
+        <button class="btn primary" type="submit">Unlock</button>
+        <p class="form-status bad" id="loginStatus"></p>
+      </form>
+
+      <div id="admin" hidden>
+        <div class="admin-bar">
+          <div class="chips" id="stateFilter" role="group" aria-label="Show"></div>
+          <button class="btn secondary" id="sync" type="button">Pull new GitHub issues</button>
+          <button class="btn secondary" id="addBtn" type="button">Add an issue</button>
+          <button class="btn secondary" id="logout" type="button">Lock</button>
+        </div>
+        <p class="form-status" id="adminStatus" role="status"></p>
+        <div id="addHolder"></div>
+        <div class="issues" id="list"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
