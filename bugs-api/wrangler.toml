@@ -15,7 +15,7 @@ ALLOWED_ORIGINS = "https://foreverwebapps.github.io"
 binding = "DB"
 database_name = "foreverwebapps-bugs"
 # Filled in by `npx wrangler d1 create foreverwebapps-bugs` (see README.md)
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "38d550da-f2e9-4cc7-9634-e3c830a7381f"
 
 # Secrets (set with `npx wrangler secret put NAME`, never committed):
 #   ADMIN_KEY        - the passphrase for bugs/admin.html (at least 16 characters)

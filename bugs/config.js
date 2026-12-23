@@ -1,7 +1,7 @@
 // Where the known issues API (bugs-api/, a Cloudflare Worker) lives, and the optional
 // Cloudflare Turnstile site key for the bug form's spam check (leave empty to skip it).
 window.BUGS_CONFIG = {
-  api: 'https://foreverwebapps-bugs.REPLACE-ME.workers.dev',
+  api: 'https://foreverwebapps-bugs.foreverwebapps-bugs.workers.dev',
   turnstileSiteKey: '',
 };
 // Local testing: bugs/?api=http://localhost:8787 points the page at `wrangler dev`
